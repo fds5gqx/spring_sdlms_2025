@@ -4,6 +4,6 @@
         "https://mybatis.org/dtd/mybatis-3-config.dtd">
 <configuration>
     <typeAliases>
-        <package name="org.zerock.ex01.domain"/>
+        <package name="org.zerock.sd_lms.domain"/>
     </typeAliases>
 </configuration>
